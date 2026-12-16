@@ -1,0 +1,38 @@
+name: Sync LeetCode
+
+# Pulls every new Accepted LeetCode submission into this repo as a commit dated to when it was solved,
+# so each solved problem shows up on the GitHub contribution graph.
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour
+  workflow_dispatch:        # Actions tab -> Sync LeetCode -> Run workflow, to sync immediately
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+      LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+    steps:
+      - name: Skip until LeetCode secrets are added
+        if: env.LEETCODE_SESSION == '' || env.LEETCODE_CSRF_TOKEN == ''
+        run: echo "::notice::Add LEETCODE_SESSION and LEETCODE_CSRF_TOKEN in Settings > Secrets and variables > Actions to enable syncing."
+
+      - name: Sync accepted submissions
+        if: env.LEETCODE_SESSION != '' && env.LEETCODE_CSRF_TOKEN != ''
+        uses: joshcai/leetcode-sync@6749b872e89b3c10d213a6e599a7424584c1fa10 # v1.7
+        with:
+          github-token: ${{ github.token }}
+          leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          leetcode-session: ${{ secrets.LEETCODE_SESSION }}
+          destination-folder: solutions
+          verbose: true
+          commit-header: "[LeetCode Sync]"

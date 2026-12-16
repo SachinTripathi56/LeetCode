@@ -1,0 +1,26 @@
+<p align="center">
+  <a href="https://leetcode.com/u/sachinTripathi556/">
+    <img src="https://leetcard.jacoblin.cool/sachinTripathi556?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode stats for sachinTripathi556"/>
+  </a>
+</p>
+
+# LeetCode solutions
+
+My accepted LeetCode solutions, synced automatically from
+[leetcode.com/u/sachinTripathi556](https://leetcode.com/u/sachinTripathi556/).
+
+- **`solutions/`** is filled by the [Sync LeetCode](.github/workflows/sync_leetcode.yml) workflow. It runs every hour,
+  and each accepted submission becomes one commit, dated to when the problem was solved.
+- The `.java` files in the root are earlier solutions written in VS Code.
+
+## Setup (one time)
+
+1. Log in to [leetcode.com](https://leetcode.com), open DevTools (F12) → **Application** → **Cookies** →
+   `https://leetcode.com`, and copy the values of `LEETCODE_SESSION` and `csrftoken`.
+2. In this repo: **Settings → Secrets and variables → Actions → New repository secret**, and add
+   - `LEETCODE_SESSION` = the `LEETCODE_SESSION` cookie
+   - `LEETCODE_CSRF_TOKEN` = the `csrftoken` cookie
+3. **Actions → Sync LeetCode → Run workflow** to sync now (the first run imports past solutions).
+
+The LeetCode session cookie expires after a few weeks. If the workflow starts failing, copy fresh cookie values and
+update the two secrets.
