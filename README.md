@@ -24,3 +24,19 @@ My accepted LeetCode solutions, synced automatically from
 
 The LeetCode session cookie expires after a few weeks. If the workflow starts failing, copy fresh cookie values and
 update the two secrets.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+## String
+|  |
+| ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+<!---LeetCode Topics End-->
