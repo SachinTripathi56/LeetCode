@@ -7,18 +7,13 @@ class Solution {
         if(k<1){
             return 0 ;
         }
-        HashMap<Integer,Integer> mp = new HashMap<>();
-        int r = 0 , l = 0 , count = 0 , N = nums.length;
+        int [] map = new int[nums.length +1]; 
+        int r = 0 , l = 0 , count = 0 , max = 0, N = nums.length;
         while(r<N){
-            mp.put(nums[r] , mp.getOrDefault(nums[r], 0)+1);
-
-            while(mp.size()>k){
+           if(map[nums[r]]++ == 0) max++;
+            while(max>k){
              
-                mp.put(nums[l], mp.get(nums[l]) -1);
-
-                if(mp.get(nums[l]) == 0){
-                    mp.remove(nums[l]);
-                }
+               if(--map[nums[l]] == 0) max-- ;
 
                 l++ ; 
             }
