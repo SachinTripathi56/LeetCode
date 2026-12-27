@@ -35,6 +35,7 @@ update the two secrets.
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SachinTripathi56/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## String
 |  |
 | ------- |
@@ -62,10 +63,12 @@ update the two secrets.
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SachinTripathi56/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/SachinTripathi56/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
+| [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## Counting
 |  |
 | ------- |
