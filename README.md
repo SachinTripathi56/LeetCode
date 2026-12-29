@@ -50,6 +50,7 @@ update the two secrets.
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/SachinTripathi56/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0209-minimum-size-subarray-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/SachinTripathi56/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/SachinTripathi56/LeetCode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/SachinTripathi56/LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -62,6 +63,7 @@ update the two secrets.
 ## Array
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/SachinTripathi56/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SachinTripathi56/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -70,6 +72,7 @@ update the two secrets.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## Counting
@@ -80,4 +83,8 @@ update the two secrets.
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/SachinTripathi56/LeetCode/tree/master/0567-permutation-in-string) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
