@@ -36,6 +36,7 @@ update the two secrets.
 | [0930-binary-subarrays-with-sum](https://github.com/SachinTripathi56/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SachinTripathi56/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1695-maximum-erasure-value](https://github.com/SachinTripathi56/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## String
 |  |
@@ -61,6 +62,7 @@ update the two secrets.
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SachinTripathi56/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SachinTripathi56/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SachinTripathi56/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1695-maximum-erasure-value](https://github.com/SachinTripathi56/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SachinTripathi56/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Array
 |  |
@@ -72,6 +74,7 @@ update the two secrets.
 | [0992-subarrays-with-k-different-integers](https://github.com/SachinTripathi56/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/SachinTripathi56/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SachinTripathi56/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1695-maximum-erasure-value](https://github.com/SachinTripathi56/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [2488-count-subarrays-with-median-k](https://github.com/SachinTripathi56/LeetCode/tree/master/2488-count-subarrays-with-median-k) |
 ## Prefix Sum
 |  |
